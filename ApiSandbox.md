@@ -1,0 +1,1 @@
+`here will be inserted a catalog of dynamic forms to query the API and get its responses`

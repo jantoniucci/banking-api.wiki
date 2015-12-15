@@ -3,12 +3,12 @@
 Welcome to the banking-api wiki!
 
 ###TL;DR
-* [API Documentation](http://tbd)
+* [API Documentation](https://github.com/jantoniucci/banking-api/wiki/ApiDocumentation)
 * [Getting Started](https://github.com/jantoniucci/banking-api/wiki/GettingStarted)
-* [API Sandbox](http://tbd)
-* [API Mock server](http://tbd)
-* [API Security](http://tbd)
-* [SDKs & Samples](http://tbd)
+* [API Sandbox](https://github.com/jantoniucci/banking-api/wiki/ApiSandbox)
+* [API Mock server](https://github.com/jantoniucci/banking-api/wiki/ApiMockServer)
+* [API Security](https://github.com/jantoniucci/banking-api/wiki/ApiSecurity)
+* [SDKs & Samples](https://github.com/jantoniucci/banking-api/wiki/SdkSamples)
 
 ## Introduction
 

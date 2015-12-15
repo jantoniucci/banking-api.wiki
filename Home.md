@@ -3,8 +3,8 @@
 Welcome to the banking-api wiki!
 
 ###TL;DR
-* [API Documentation](https://github.com/jantoniucci/banking-api/wiki/ApiDocumentation)
 * [Getting Started](https://github.com/jantoniucci/banking-api/wiki/GettingStarted)
+* [API Documentation](https://github.com/jantoniucci/banking-api/wiki/ApiDocumentation)
 * [API Sandbox](https://github.com/jantoniucci/banking-api/wiki/ApiSandbox)
 * [API Mock server](https://github.com/jantoniucci/banking-api/wiki/ApiMockServer)
 * [API Security](https://github.com/jantoniucci/banking-api/wiki/ApiSecurity)
